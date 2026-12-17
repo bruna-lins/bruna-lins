@@ -1,67 +1,41 @@
-<img align="right">
-
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&color=BA5ACA&center=true&vCenter=true&width=500&lines=Hii!+I'm+Bruna+👋;I'm+a+Back-End+Developer;Feel+free+to+explore!+🥰" alt="Hi, I'm Bruna. Feel free to explore">
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&pause=1200&color=BA5ACA&center=true&vCenter=true&width=600&lines=Hi!+I'm+Bruna+%F0%9F%91%8B;Back-end+Developer;Node.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL;Feel+free+to+explore!" alt="Hi! I'm Bruna, back-end developer. Node.js, TypeScript, PostgreSQL.">
 </div>
 
-<div style="display: inline_block">
-   <a href="https://ibb.co/CKzhCWw"><img src="https://i.ibb.co/CKzhCWw/bruna-gif.gif" align="right" alt="representative illustration" border="0"></a>
-  <p align="left">
-    
-<h2>:woman_technologist: About me</h2>
-  <p>
-:alien: Following what motivates me
-    <br>
-:nerd_face: Currently, I'm focusing in Node and Typescript
-    <br>  
-:email: Contact: brunacalipin@gmail.com
-    <br>
-  </p>  
-  </div>
-  
-  <br>
-  <h2>:chart_with_upwards_trend: What am I practicing </h2>
-  <a href="https://github.com/bruna-lins">
-  <img " height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bruna-lins&layout=compact&langs_count=7&theme=radical&border_radius=10"/>
-  <br>
+<img src="https://i.ibb.co/CKzhCWw/bruna-gif.gif" align="right" width="180" alt="Animated illustration of Bruna">
 
-  <div>
-    <br>
-      <h2 align="center"> 👩‍💻 Languages ​​& Frameworks & Tools </h2>
-    <br>
+## 👩‍💻 About me
+
+I'm a back-end developer from Recife, Brazil. I build APIs, integrations and process automation with **Node.js** and **TypeScript**.
+
+- ⚙️ I enjoy turning messy processes into simple, reliable APIs and automations
+- 🔁 Focused on systems that keep working when something fails: idempotency, retries, messaging and good logs
+- 👩‍🏫 Three years mentoring students in a full-stack development program
+- 📚 Degree in Library and Information Science, which shaped how I organize data and write documentation
+
+## 🛠️ Tech stack
+
+**Main stack**
+
+<p><img src="https://img.shields.io/badge/Node.js-2D2438?style=flat-square&logo=nodedotjs&logoColor=5FA04E" height="28" alt="Node.js" title="Node.js"> <img src="https://img.shields.io/badge/TypeScript-2D2438?style=flat-square&logo=typescript&logoColor=3178C6" height="28" alt="TypeScript" title="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-2D2438?style=flat-square&logo=javascript&logoColor=F7DF1E" height="28" alt="JavaScript" title="JavaScript"> <img src="https://img.shields.io/badge/Express-2D2438?style=flat-square&logo=express&logoColor=FFFFFF" height="28" alt="Express" title="Express"> <img src="https://img.shields.io/badge/PostgreSQL-2D2438?style=flat-square&logo=postgresql&logoColor=699ECA" height="28" alt="PostgreSQL" title="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-2D2438?style=flat-square&logo=redis&logoColor=FF4438" height="28" alt="Redis" title="Redis"> <img src="https://img.shields.io/badge/RabbitMQ-2D2438?style=flat-square&logo=rabbitmq&logoColor=FF6600" height="28" alt="RabbitMQ" title="RabbitMQ"> <img src="https://img.shields.io/badge/Docker-2D2438?style=flat-square&logo=docker&logoColor=2496ED" height="28" alt="Docker" title="Docker"></p>
+
+**Also worked with**
+
+<p><img src="https://img.shields.io/badge/C%23-2D2438?style=flat-square" height="28" alt="C#" title="C#"> <img src="https://img.shields.io/badge/.NET-2D2438?style=flat-square&logo=dotnet&logoColor=A78BFA" height="28" alt=".NET" title=".NET"> <img src="https://img.shields.io/badge/Java-2D2438?style=flat-square&logo=openjdk&logoColor=FFFFFF" height="28" alt="Java" title="Java"> <img src="https://img.shields.io/badge/Spring%20Boot-2D2438?style=flat-square&logo=springboot&logoColor=6DB33F" height="28" alt="Spring Boot" title="Spring Boot"> <img src="https://img.shields.io/badge/MongoDB-2D2438?style=flat-square&logo=mongodb&logoColor=47A248" height="28" alt="MongoDB" title="MongoDB"> <img src="https://img.shields.io/badge/MySQL-2D2438?style=flat-square&logo=mysql&logoColor=6FA8C9" height="28" alt="MySQL" title="MySQL"> <img src="https://img.shields.io/badge/AWS-2D2438?style=flat-square" height="28" alt="AWS" title="AWS"> <img src="https://img.shields.io/badge/Azure-2D2438?style=flat-square" height="28" alt="Azure" title="Azure"> <img src="https://img.shields.io/badge/Vue-2D2438?style=flat-square&logo=vuedotjs&logoColor=4FC08D" height="28" alt="Vue" title="Vue"> <img src="https://img.shields.io/badge/React-2D2438?style=flat-square&logo=react&logoColor=61DAFB" height="28" alt="React" title="React"></p>
+
+## 📂 What you'll find here
+
+My professional work lives in private repositories. The public ones are mostly **study projects** and **material I prepared for the students I mentored**, such as:
+
+- [Security-Comentado](https://github.com/bruna-lins/Security-Comentado): Spring Security project used to guide students
+- [ShoppingCatalog](https://github.com/bruna-lins/ShoppingCatalog): product catalog API in Java and Spring, with authentication and user roles
+- [PokeTeam-vuets](https://github.com/bruna-lins/PokeTeam-vuets): front-end study with Vue and TypeScript
+
+## 📫 Let's talk
+
+<a href="https://www.linkedin.com/in/brulins/?locale=en-US"><img src="https://img.shields.io/badge/LinkedIn-BA5ACA?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:brunacalipin@gmail.com"><img src="https://img.shields.io/badge/Email-BA5ACA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
 <div align="center">
-
-  <img alt="Java" height="30" width="40" title="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" />
-  <img alt="Springboot" height="30" width="40" title="Springboot" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
-  <img alt="JUnit5" height="30" width="40" title="JUnit5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-line-wordmark.svg" />
-  <img alt="C#" height="30" width="40" title="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
-  <img alt=".NET" height="30" width="40" title=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
-  <img alt="AWS" height="30" width="40" title="AWS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" />
-  <img alt="Azure" height="30" width="40" title="Azure" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original-wordmark.svg" />
-  <img alt="Mongodb" height="30" width="40" title="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-plain-wordmark.svg" />
-  <img alt="Mysql" height="30" width="40" title="MySql" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" />
-  <br>
-  <br>
-  <img alt="AngularJS" height="30" width="40" title="AngularJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-plain.svg" />
-  <img alt="Vue3" height="30" width="40" title="Vue3" src="https://br.vuejs.org/images/logo.svg" />
-  <img alt="React" height="30" width="40" title="ReactJS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" />
-  <img alt="Redux" height="30" width="40" title="Redux" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" />
-  <img alt="JavaScript" height="30" width="40" title="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" />
-  <img alt="TypeScript" height="30" width="40" title="TypeScript" src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" />       
-  <img alt="TypeScript" height="30" width="40" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain-wordmark.svg" />  
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=20&pause=1200&color=BA5ACA&center=true&vCenter=true&width=400&lines=Thanks+for+visiting!+%F0%9F%92%9C" alt="Thanks for visiting!">
 </div>
-  </div>
-  
-<div align="center">
-  <br>   
-  <br>
-   <a href="https://www.linkedin.com/in/brulins/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" alt="LinkedIn" title="LinkedIn"></a>
-</div>
-
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&color=BA5ACA&center=true&vCenter=true&lines=Thanks+for+you+visit!">
-  </a>
-</h1>
