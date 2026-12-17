@@ -14,7 +14,7 @@
   <p>
 :alien: Following what motivates me
     <br>
-:nerd_face: Currently, I'm focusing in Java and AWS
+:nerd_face: Currently, I'm focusing in Node and Typescript
     <br>  
 :email: Contact: brunacalipin@gmail.com
     <br>
