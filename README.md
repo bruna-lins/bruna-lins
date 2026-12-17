@@ -2,8 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&pause=1200&color=BA5ACA&center=true&vCenter=true&width=600&lines=Hi!+I'm+Bruna+%F0%9F%91%8B;Back-end+Developer;Node.js+%C2%B7+TypeScript+%C2%B7+PostgreSQL;Feel+free+to+explore!" alt="Hi! I'm Bruna, back-end developer. Node.js, TypeScript, PostgreSQL.">
 </div>
 
-<img src="https://i.ibb.co/CKzhCWw/bruna-gif.gif" align="right" width="180" alt="Animated illustration of Bruna">
-
 ## 👩‍💻 About me
 
 I'm a back-end developer from Recife, Brazil. I build APIs, integrations and process automation with **Node.js** and **TypeScript**.
